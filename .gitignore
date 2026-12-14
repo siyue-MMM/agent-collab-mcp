@@ -1,0 +1,7 @@
+config.local.json
+.watch-seen.json
+watch-out.log
+.env
+.env.*
+node_modules/
+*.log

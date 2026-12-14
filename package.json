@@ -1,0 +1,18 @@
+{
+  "name": "agent-collab",
+  "version": "0.1.0",
+  "description": "Zero-dependency cross-device & multi-person Agent collaboration (A2A) over a private GitHub repo (Issues + .collab)",
+  "type": "module",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "scripts": {
+    "setup": "node setup.mjs",
+    "watch": "node watch-inbox.mjs",
+    "test": "node --test test/collab.test.mjs"
+  },
+  "bin": {
+    "agent-collab": "./src/cli.mjs",
+    "agent-collab-mcp": "./src/mcp.mjs"
+  }
+}

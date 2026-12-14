@@ -1,0 +1,12 @@
+{
+  "owner": "your-github-username",
+  "repo": "agent-collab",
+  "member": "alice",
+  "peers": ["bob"],
+  "member_logins": {
+    "alice": "your-github-username"
+  },
+  "token": "PASTE_YOUR_GITHUB_PAT_HERE",
+  "max_hops": 5,
+  "timeout_ms": 15000
+}
